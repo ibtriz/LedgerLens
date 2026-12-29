@@ -1,25 +1,29 @@
-# LedgerLens
+<div align="center">
+
+<p><sub>IBTRIZ.EXE / PROJECT 002 · DATA SYSTEMS</sub></p>
+
+<img src="https://raw.githubusercontent.com/ibtriz/ibtriz/fbe4c9a915effc10ccd745d63b02a9db30847eaf/img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png" width="104" alt="Blue Luma — subtle project mascot" />
+
+# LEDGERLENS
+
 ### Financial Data Intelligence Platform
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=22&duration=3000&pause=1000&color=74A8FD&center=true&vCenter=true&width=850&lines=Financial+Data+Engineering;Data+quality+is+part+of+the+pipeline;Turning+synthetic+transactions+into+reliable+insights." alt="Typing SVG" />
+*Turning synthetic transactions into reliable, traceable insights.*
+
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=3200&pause=1200&color=74A8FD&center=true&vCenter=true&width=760&lines=INGEST.+VALIDATE.+RECONCILE.;DATA+QUALITY+BY+DESIGN.;FROM+RAW+RECORDS+TO+RELIABLE+INSIGHTS." alt="LedgerLens — Ingest, validate, reconcile" />
+
+<p>
+  <img src="https://img.shields.io/badge/STATUS-PLANNING-74A8FD?style=flat-square&labelColor=0A0A0F" alt="Status: Planning" />
+  <img src="https://img.shields.io/badge/FOCUS-DATA_ENGINEERING-74A8FD?style=flat-square&labelColor=0A0A0F" alt="Focus: Data Engineering" />
+  <img src="https://img.shields.io/badge/BACKEND-JAVA-74A8FD?style=flat-square&labelColor=0A0A0F" alt="Backend: Java" />
+  <img src="https://img.shields.io/badge/DATA-SYNTHETIC-74A8FD?style=flat-square&labelColor=0A0A0F" alt="Synthetic data only" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-PLANNING-74A8FD?style=flat-square&labelColor=0A0A0F" alt="Project status" />
-  <img src="https://img.shields.io/badge/FOCUS-DATA_ENGINEERING-74A8FD?style=flat-square&labelColor=0A0A0F" alt="Data Engineering" />
-  <img src="https://img.shields.io/badge/BACKEND-JAVA-74A8FD?style=flat-square&labelColor=0A0A0F" alt="Java Backend" />
-  <img src="https://img.shields.io/badge/DATA-SYNTHETIC-74A8FD?style=flat-square&labelColor=0A0A0F" alt="Synthetic Data" />
-</p>
+<p><b>Data Engineering · Backend services · Data quality</b></p>
 
-<p align="center">
-  <b>Data Engineering first. Backend as a service layer. AI as an extension.</b>
-</p>
+[English](#english) · [Português](#português)
 
-<p align="center">
-  <a href="#english">English</a> ·
-  <a href="#portugues">Português</a>
-</p>
+</div>
 
 ---
 
